@@ -22,6 +22,16 @@ window.SITE = {
       "type": "markt",
       "title": "Wintermarkt ‘De Wermste Dries’",
       "town": "Drieslinter"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "markt",
+      "end": "2026-12-13",
+      "time": "11:00",
+      "title": "Ambachtenmarkt bij Totemannenbak",
+      "town": "Tienen",
+      "place": "Mozartpleintje",
+      "link": "https://www.visit.tienen.be/totemannenbak-en-ambachtenmarkt"
     }
   ]
 };
