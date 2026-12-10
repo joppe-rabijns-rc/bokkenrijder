@@ -24,6 +24,15 @@ window.SITE = {
       "town": "Drieslinter"
     },
     {
+      "date": "2026-12-20",
+      "type": "markt",
+      "time": "14:00",
+      "title": "De Kleine Tiense Kerstmarkt",
+      "town": "Tienen",
+      "place": "Donystraat 113",
+      "note": "Waar lokale handen kerstmagie maken"
+    },
+    {
       "date": "2026-12-11",
       "type": "markt",
       "end": "2026-12-13",
@@ -33,6 +42,13 @@ window.SITE = {
       "place": "Mozartpleintje",
       "link": "https://www.visit.tienen.be/totemannenbak-en-ambachtenmarkt",
       "note": "Bij Pigeon Koffie"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "markt",
+      "town": "Tienen",
+      "place": "Veemarkt",
+      "title": "Zoet & Zilt"
     }
   ]
 };
