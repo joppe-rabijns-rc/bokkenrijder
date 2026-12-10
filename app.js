@@ -126,7 +126,7 @@
         location: {
           '@type': 'Place',
           name: ev.place || ev.title,
-          address: { '@type': 'PostalAddress', addressLocality: ev.town, addressCountry: 'BE' },
+          address: { '@type': 'PostalAddress', ...(ev.place && { streetAddress: ev.place }), addressLocality: ev.town, addressCountry: 'BE' },
         },
         organizer: { '@type': 'Organization', name: 'Het Bokkenrijdertje', url: new URL('./', location.href).href },
       })),
