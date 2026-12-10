@@ -192,8 +192,11 @@
       route.href = next.link || mapsUrl(next);
       $('[data-next-ics]').addEventListener('click', (e) => { downloadIcs(next); confirmAdded(e.currentTarget, 'Staat erin'); });
       const label = ongoing || n === 0 ? 'Vandaag!' : n === 1 ? 'Morgen!' : `nog<b>${n}</b>dagen`;
-      $('[data-countdown]').innerHTML = label;
-      $('.sticker--next').setAttribute('aria-label', ongoing || n === 0 ? 'Vandaag' : n === 1 ? 'Morgen' : `Nog ${n} dagen`);
+      const spoken = ongoing || n === 0 ? 'Vandaag' : n === 1 ? 'Morgen' : `Nog ${n} dagen`;
+      $$('[data-countdown]').forEach((el) => (el.innerHTML = label));
+      $('.sticker--next').setAttribute('aria-label', spoken);
+      const heroSticker = $('[data-hero-sticker]');
+      if (heroSticker) { heroSticker.setAttribute('aria-label', `Volgende stop: ${spoken.toLowerCase()} in ${next.town}`); heroSticker.hidden = false; }
       nextEl.hidden = false;
 
       const chip = $('[data-next-chip]');
